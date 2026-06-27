@@ -1,5 +1,7 @@
 package model;
 
+import java.util.Objects;
+
 public class Product {
     private String id;
     private String name;
@@ -56,5 +58,22 @@ public class Product {
 
     public void setRating(double rating) {
         this.rating = rating;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof Product)) {
+            return false;
+        }
+        Product other = (Product) obj;
+        return Objects.equals(id, other.id);
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(id);
     }
 }
