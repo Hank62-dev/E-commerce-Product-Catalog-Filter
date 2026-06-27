@@ -1,0 +1,10 @@
+PD00001|Apple iPhone 15|Apple|999.99|4.80
+PD00002|Samsung Galaxy S24|Samsung|899.50|4.70
+PD00003|Sony WH-1000XM5|Sony|349.00|4.90
+PD00004|Dell XPS 13|Dell|1299.00|4.60
+PD00005|HP Pavilion 15|HP|749.00|4.20
+PD00006|Asus ROG Strix G16|Asus|1599.00|4.50
+PD00007|Lenovo ThinkPad X1|Lenovo|1399.00|4.80
+PD00008|Nike Air Zoom Pegasus|Nike|129.99|4.40
+PD00009|Adidas Ultraboost|Adidas|179.99|4.30
+PD00010|Canon EOS R50|Canon|679.00|4.70
