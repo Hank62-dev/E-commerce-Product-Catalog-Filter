@@ -4,10 +4,17 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import model.Product;
+import utils.MyBalancedTree;
 
 public class ProductCatalog implements IndexStructure {
     private final ArrayList<Product> products = new ArrayList<>();
     private final HashMap<String, Product> productById = new HashMap<>();
+    
+    private final MyBalancedTree priceIndex = new MyBalancedTree(); 
+
+    public MyBalancedTree getPriceIndex() {
+        return priceIndex;
+    }
 
     public List<Product> getProducts() {
         return products;
@@ -24,6 +31,8 @@ public class ProductCatalog implements IndexStructure {
         }
         products.add(product);
         productById.put(product.getId(), product);
+        
+        priceIndex.insert(product.getPrice(), product); 
     }
 
     @Override

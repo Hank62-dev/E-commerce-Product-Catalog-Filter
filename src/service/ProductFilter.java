@@ -3,17 +3,54 @@ package service;
 import java.util.ArrayList;
 import java.util.List;
 import model.Product;
+import repository.ProductCatalog;
 
 public class ProductFilter {
-    public List<Product> filterByBrand(List<Product> products, String brand) {
-        return new ArrayList<>();
+    
+    private ProductCatalog catalog;
+
+    public ProductFilter(ProductCatalog catalog) {
+        this.catalog = catalog;
+    }
+    
+    public List<Product> filterByName(String name) {
+        
+        
+        List<Product> products = catalog.getProducts();
+        
+        if(name == null || name.trim().isEmpty()) return products;
+        
+        List<Product> matchItem = new ArrayList<>();
+        String lowerBrand = name.toLowerCase().trim();
+        
+        for (Product item : products) {
+            if(item.getName() != null && item.getName().toLowerCase().contains(lowerBrand)){
+                matchItem.add(item);
+            }
+        }
+        
+        return matchItem;
     }
 
-    public List<Product> filterByPriceRange(List<Product> products, double min, double max) {
-        return new ArrayList<>();
+    public List<Product> filterByPriceRange(double min, double max) {
+        List<Product> products = catalog.getProducts();
+        
+        List<Product> matchItem = new ArrayList<>();
+        
+        catalog.getPriceIndex().rangeQuery(min, max, matchItem);
+
+        return matchItem;
     }
 
-    public List<Product> filterByRating(List<Product> products, double minRating) {
-        return new ArrayList<>();
+    public List<Product> filterByRating(double minRating) {
+        List<Product> products = catalog.getProducts();
+        
+        List<Product> matchItem = new ArrayList<>();
+        for (Product item : products) {
+            if(item.getRating() >= minRating){
+                matchItem.add(item);
+            }
+        }
+        return matchItem;
     }
 }

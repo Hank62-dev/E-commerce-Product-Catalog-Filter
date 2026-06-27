@@ -11,8 +11,8 @@ public class MyBalancedTree<T extends Comparable<T>> {
 
     public void remove(T value) {
     }
-
-    public List<T> rangeQuery(T min, T max) {
+    
+    public List<T> rangeQuery(T min, T max, List<T> products) {
         return new ArrayList<>();
     }
 }
