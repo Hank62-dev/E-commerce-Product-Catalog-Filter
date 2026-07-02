@@ -4,7 +4,6 @@ import java.util.ArrayList;
 import java.util.List;
 import model.Product;
 import repository.ProductCatalog;
-import utils.SetIntersectionUtil;
 
 public class ProductFilter {
     
@@ -54,8 +53,15 @@ public class ProductFilter {
     }
 
     public List<Product> filterByBrand(String brand) {
-        List<Product> products = catalog.getProducts();
+        return filterByBrand(catalog.getProducts(), brand);
+    }
 
+    public List<Product> filterByBrandAndPriceRange(String brand, double min, double max) {
+        List<Product> byPrice = filterByPriceRange(min, max);
+        return filterByBrand(byPrice, brand);
+    }
+
+    private List<Product> filterByBrand(List<Product> products, String brand) {
         if (brand == null || brand.trim().isEmpty()) {
             return new ArrayList<>(products);
         }
@@ -70,11 +76,5 @@ public class ProductFilter {
         }
 
         return matchItem;
-    }
-
-    public List<Product> filterByBrandAndPriceRange(String brand, double min, double max) {
-        List<Product> byBrand = filterByBrand(brand);
-        List<Product> byPrice = filterByPriceRange(min, max);
-        return SetIntersectionUtil.intersect(byBrand, byPrice);
     }
 }

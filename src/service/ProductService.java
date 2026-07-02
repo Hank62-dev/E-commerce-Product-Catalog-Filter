@@ -257,4 +257,8 @@ public class ProductService {
         }
     }
 
+    public boolean addProductDirectly(Product product) {
+    return catalog.addProduct(product);
+}
+    
 }

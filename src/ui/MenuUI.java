@@ -46,6 +46,24 @@ public class MenuUI {
                 case "8":
                     productCatalogConsole.combinedFilter();
                     break;
+                case "9":
+                    productCatalogConsole.sortByPrice();
+                    break;
+                case "10":
+                    productCatalogConsole.sortByRating();
+                    break;
+                case "11":
+                    productCatalogConsole.sortByName();
+                    break;
+                case "12":
+                    productCatalogConsole.showStatistics();
+                    break;
+                case "13":
+                    productCatalogConsole.saveToFile();
+                    break;
+                case "14":
+                    productCatalogConsole.loadFromFile();
+                    break;
                 case "0":
                     System.out.println("Bye.");
                     return;
@@ -66,6 +84,12 @@ public class MenuUI {
         System.out.println("6. Filter by price");
         System.out.println("7. Filter by rating");
         System.out.println("8. Combined filter");
+        System.out.println("9. Sort By Price");
+        System.out.println("10. Sort By Rating");
+        System.out.println("11. Sort By Name");
+        System.out.println("12. Statistics");
+        System.out.println("13. Save File");
+        System.out.println("14. Load File");
         System.out.println("0. Exit");
     }
 }
