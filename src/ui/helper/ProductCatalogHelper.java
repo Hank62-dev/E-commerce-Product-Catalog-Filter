@@ -1,6 +1,7 @@
 package ui.helper;
 
 import java.util.List;
+import java.util.Comparator;
 import java.util.Scanner;
 import service.ProductFilter;
 import service.ProductService;
@@ -55,19 +56,19 @@ public class ProductCatalogHelper {
 
     public void sortByPrice() {
         List<Product> list = productService.getAllProducts();
-        new ProductSorter().sortByPrice(list);
+        new ProductSorter().mergeSort(list, Comparator.comparingDouble(Product::getPrice));
         ProductTablePrinter.print("Products Sorted By Price (Low to High)", list);
     }
 
     public void sortByRating() {
         List<Product> list = productService.getAllProducts();
-        new ProductSorter().sortByRating(list);
+        new ProductSorter().mergeSort(list, (p1, p2) -> Double.compare(p2.getRating(), p1.getRating()));
         ProductTablePrinter.print("Products Sorted By Rating (High to Low)", list);
     }
 
     public void sortByName() {
         List<Product> list = productService.getAllProducts();
-        new ProductSorter().sortByName(list);
+        new ProductSorter().mergeSort(list);
         ProductTablePrinter.print("Products Sorted Alphabetically By Name", list);
     }
 

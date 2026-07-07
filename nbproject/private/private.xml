@@ -2,6 +2,24 @@
 <project-private xmlns="http://www.netbeans.org/ns/project-private/1">
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
-        <group/>
+        <group>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/src/service/ProductService.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/src/service/ProductSorter.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/src/model/Product.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/src/service/ProductStatistics.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/src/service/ProductFilter.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/src/main/Main.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/src/repository/ProductCatalog.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/src/utils/SetIntersectionUtil.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/src/utils/MyBalancedTree.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/src/ui/helper/ProductTablePrinter.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/test/mainTest/CombinedFilterBenchmark.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/test/mainTest/Main.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/src/ui/MenuUI.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/src/repository/IndexStructure.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/src/ui/helper/ProductCatalogHelper.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/src/utils/MyTreeNode.java</file>
+            <file>file:/D:/Data/FPT/Semeter_4/CSD201/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce%20Product%20Catalog%20Filter%20edited/E-commerce-Product-Catalog-Filter/src/service/ProductStorage.java</file>
+        </group>
     </open-files>
 </project-private>
